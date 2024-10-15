@@ -36,17 +36,17 @@ O Tax Tracker é uma plataforma web voltada para contadores autônomos e pequena
 
 ### Tecnologias Utilizadas:
 * **Backend:**
-   * *PHP:* Responsável pelo gerenciamento das funcionalidades de backend e integração com o banco de dados.
+   * **PHP:** Responsável pelo gerenciamento das funcionalidades de backend e integração com o banco de dados.
 * **Frontend:**
-   * *HTML, CSS, JavaScript:* Usados para construir a interface de usuário.
+   * **HTML, CSS, JavaScript:** Usados para construir a interface de usuário.
    * *Bootstrap:* Framework CSS para garantir um design responsivo e moderno.
 * **Banco de Dados:**
-   * *MySQL:* Utilizado para armazenar informações de clientes, declarações e documentos.
+   * **MySQL:** Utilizado para armazenar informações de clientes, declarações e documentos.
 * **Bibliotecas e Ferramentas:**
-   * *jQuery:* Facilita a manipulação do DOM e a implementação de funcionalidades dinâmicas via AJAX.
-   * *AJAX:* Para atualizar partes da página sem recarregá-la completamente, oferecendo uma melhor experiência ao usuário.
-   * *Docker:* Para criar contêineres isolados que irão rodar os diferentes componentes da aplicação, garantindo que o sistema funcione da mesma forma em qualquer ambiente.
-   * *Docker Compose:* Para orquestrar múltiplos contêineres com um único comando, facilitando a configuração e a manutenção do ambiente de desenvolvimento.
+   * **jQuery:** Facilita a manipulação do DOM e a implementação de funcionalidades dinâmicas via AJAX.
+   * **AJAX:** Para atualizar partes da página sem recarregá-la completamente, oferecendo uma melhor experiência ao usuário.
+   * **Docker:** Para criar contêineres isolados que irão rodar os diferentes componentes da aplicação, garantindo que o sistema funcione da mesma forma em qualquer ambiente.
+   * **Docker Compose:** Para orquestrar múltiplos contêineres com um único comando, facilitando a configuração e a manutenção do ambiente de desenvolvimento.
 
 ### Justificativa das Tecnologias:
 * **PHP e MySQL** são amplamente utilizados em sistemas web, oferecem boa documentação e suporte, além de serem confiáveis para sistemas de médio porte.
