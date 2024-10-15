@@ -34,3 +34,19 @@ O Tax Tracker é uma plataforma web voltada para contadores autônomos e pequena
 
 ## Requisitos Técnicos
 
+### Tecnologias Utilizadas:
+* **Backend:**
+   * *PHP:* Responsável pelo gerenciamento das funcionalidades de backend e integração com o banco de dados.
+* **Frontend:**
+   * *HTML, CSS, JavaScript:* Usados para construir a interface de usuário.
+   * *Bootstrap:* Framework CSS para garantir um design responsivo e moderno.
+* **Banco de Dados:**
+   * *MySQL:* Utilizado para armazenar informações de clientes, declarações e documentos.
+* **Bibliotecas e Ferramentas:**
+   * *jQuery:* Facilita a manipulação do DOM e a implementação de funcionalidades dinâmicas via AJAX.
+   * *AJAX:* Para atualizar partes da página sem recarregá-la completamente, oferecendo uma melhor experiência ao usuário.
+
+### Justificativa das Tecnologias:
+* **PHP e MySQL** são amplamente utilizados em sistemas web, oferecem boa documentação e suporte, além de serem confiáveis para sistemas de médio porte.
+* **Bootstrap** são amplamente utilizados em sistemas web, oferecem boa documentação e suporte, além de serem confiáveis para sistemas de médio porte.
+* **Ajax e jQuery** garantem uma experiência dinâmica e interativa, essencial para funcionalidades como upload de documentos e preenchimento automático de campos sem recarregar a página.
