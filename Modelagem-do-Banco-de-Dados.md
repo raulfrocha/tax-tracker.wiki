@@ -1,7 +1,9 @@
 # Explicação das tabelas
 
 Accountants - Contadores
+
 ![image](https://github.com/user-attachments/assets/147df6b6-79cb-44fb-bf2d-cce6119315cd)
+
 **Objetivo:** Armazena dados dos contadores que gerenciam clientes e declarações de imposto, os contadores serão os usuários do sistema.
 
 roles - Cargos
