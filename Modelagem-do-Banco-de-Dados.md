@@ -1,5 +1,7 @@
 # Explicação das tabelas
 
+[Vídeo de apresentação da Modelagem do Banco de Dados](https://youtu.be/ymVmAzoo1vw)
+
 
 ### accountants - Contadores
 
