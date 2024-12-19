@@ -6,5 +6,5 @@ Uma aplicação para o gerenciamento de declarações de imposto de renda, pensa
 2. [Diagramas de Atividades](https://github.com/yuutokolanz/tax-tracker/wiki/Diagramas-de-Atividade)
 3. [Modelagem do Banco de Dados](https://github.com/yuutokolanz/tax-tracker/wiki/Modelagem-do-Banco-de-Dados)
 4. [Funcionalidade: Autenticação de usuário](https://github.com/yuutokolanz/tax-tracker/wiki/Funcionalidade:-Auntenticação-de-usuário)
-5. [Funcionalidade: CRUD completo do sistema](https://github.com/yuutokolanz/tax-tracker/wiki/CRUD-completo-do-sistema)
+5. [Funcionalidade: CRUD completo do sistema](https://github.com/yuutokolanz/tax-tracker/wiki/Funcionalidade:-CRUD-completo-do-sistema)
 6. [Mantenedores do Projeto](https://github.com/yuutokolanz/tax-tracker/wiki/Mantenedores-do-Projeto)
